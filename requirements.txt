@@ -1,0 +1,13 @@
+fastapi
+langchain
+langchain-community
+langgraph
+langchain-openai
+faiss-cpu
+python-dotenv
+langchain-groq
+pydantic
+sqlalchemy
+uvicorn
+streamlit
+requests
